@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#menuppal{
+    display: flex;
+    width: 100%;
+    position: absolute;
+    
+}
+
+.banner{
+    /* position: absolute; */
+}
+#imagb1{
+    width: 100%;
+}
+
+.michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.botonppal{
+    width: 25%;
+    height: 80px;
+    background-color: #03318C;
+    text-align: center;
+    padding: 35px;
+    color: #2BB9D9;
+    box-shadow: 5px 5px 20px 5px black;
+}
+
+#galeria{
+    margin-top: -5px;
+    border: 2px solid black;
+    display: flex;
+    background-image: url('images/textura1.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#contvideo{
+    width: 40%;
+    margin-left: 5%;
+    margin-top: 40px;
+    
+}
+
+#contimagen{
+    width: 40%; 
+}
+#img1{
+    width: 522px;
+    margin-left: 15%;
+    margin-top: 40px;
+}
